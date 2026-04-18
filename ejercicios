@@ -1,0 +1,26 @@
+#pedir al usuario hasta donde la serie 10 desplegando en pantalla 1 par 2 impar hasta el 10 
+cont = 0
+con_serie =0
+con_serie = int(input("ingrese hasta donde la serie"))
+
+while cont < con_serie:
+      cont = cont + 1
+      if cont % 2 == 0:
+        print (f"(cont) es par")
+      else:
+        print (f"(cont) es impar")  
+print ("fin")        
+
+
+#pedir al usuario hasta donde la serie 10 desplegando en pantalla 1 par 2 impar hasta el 10
+capitulo =0
+serie = 0
+
+serie=int(input("ingrese el capitulo de la serie:"))
+
+while capitulo <=20:
+   capitulo +=1
+   if capitulo % 2 == 0:
+      print("capitulo",capitulo,"es par")
+   else:
+      print ("capitulo",capitulo,"es impar")   
